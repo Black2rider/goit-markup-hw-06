@@ -11,14 +11,14 @@
         integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="./css/styles.css">
-   
+    <script src="./js/modal.js" defer></script>
 </head>
 
 <body>
     <header class="header">
         <div class="header-wrapper container">
             <a class="logo" href="./index.html"><span class="logo-link">Web</span>Studio</a>
-            <button class="header-button-open" type="button">
+            <button class="header-button-open" type="button" data-menu-open>
                  <svg class="header-button-icon" width="24" height="24">
                      <use href="./images/icons.svg#icon-solid-menu">
                      </use>
@@ -39,12 +39,70 @@
             </address>
         </div>
     </header>
+    <div class="modal-mob-menu" data-menu>
+        <div class="mob-menu">
+            <button class="modal-close" type="button" data-menu-close>
+                <svg class="modal-close-vector" width="8" height="8" >
+                    <use href="./images/icons.svg#icon-close" ></use>
+                </svg>
+            </button>
+            <div class="mob-nav">
+                <ul class="mob-nav-list">
+                     <li class="mob-nav-item"><a class="mob-nav-link current-link" href="./index.html">Studio</a></li>
+                    <li class="mob-nav-item"><a class="mob-nav-link " href="">Portfolio</a></li>
+                    <li class="mob-nav-item"><a class="mob-nav-link" href="">Contacts</a></l>
+                </ul>
+            </div>
+            <div class="mob-wrapper">
+                <address class="mob-address">
+                <ul class="mob-address-list">
+                    <li class="mob-address-item"><a class="mob-address-link" href="mailto:info@devstudio.com">info@devstudio.com</a></li>
+                    <li class="mob-address-item"><a class="mob-address-link" href="tel:+110001111111">+11 (000) 111-11-11</a></li>
+                </ul>
+            </address>
+            <ul class="mob-icon-list">
+                <li class="mob-icon-item">
+                    <a class="mob-link" href="">
+                        <svg class="mob-icon" width="16" height="16">
+                             <use href="./images/icons.svg#icon-instagram">
+                            </use>
+                        </svg>
+                    </a>
+                </li>
+                <li class="mob-icon-item">
+                    <a class="mob-link" href="">
+                        <svg class="mob-icon" width="16" height="16">
+                            <use href="./images/icons.svg#icon-twitter">
+                            </use>
+                        </svg>
+                    </a>
+                </li>
+                <li class="mob-icon-item">
+                     <a class="mob-link" href="">
+                        <svg class="mob-icon" width="16" height="16">
+                             <use href="./images/icons.svg#icon-facebook">
+                            </use>
+                        </svg>
+                    </a>
+                </li>
+                <li class="mob-icon-item">
+                    <a class="mob-link" href="">
+                        <svg class="mob-icon" width="16" height="16">
+                            <use href="./images/icons.svg#icon-linkedin">
+                            </use>
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+            </div>
+        </div>
+    </div>
 
     <main>
         <section class="hero">
             <div class="hero-wrapper container">
             <h1 class="hero-title">Effective Solutions for Your Business</h1>
-            <button class="hero-button" type="button">Order Service</button>
+            <button class="hero-button" type="button" data-modal-open>Order Service</button>
             </div>
         </section>
 
@@ -397,9 +455,9 @@
         </div>
     </footer>
 
-    <div class="modal-overlay">
+    <div class="modal-overlay" data-modal>
         <div class="modal">
-            <button class="modal-close" type="button">
+            <button class="modal-close" type="button" data-modal-close>
                 <svg class="modal-close-vector" width="8" height="8" >
                     <use href="./images/icons.svg#icon-close" ></use>
                 </svg>
@@ -454,7 +512,9 @@
                             <use href="./images/icons.svg#icon-vector"></use>
                         </svg>
                     </span>
-                    I accept the terms and conditions of the &nbsp;<a class="form-checkbox-link" href="">Privacy Policy</a>
+                    <span class="form-checkbox-text">
+                    I accept the terms and conditions of the <a class="form-checkbox-link" href="">Privacy Policy</a>
+                    </span>
                     </label>
                 </div>
                 <div class="btn-div">
