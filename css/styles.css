@@ -303,7 +303,7 @@ img {
 .hero {
   display: block;
   margin: 0 auto;
-  max-width: 100%;
+  max-width: 320px;
   background-color: var(--navy-blue);
   background-image: linear-gradient(
     to bottom,
@@ -986,6 +986,9 @@ margin-bottom: 16px;
   transform: translateY(1px);
 }
 
+
+
+
 @media screen and (min-width: 768px) {
 
   /*************************** MAIN STYLES********************/
@@ -1083,7 +1086,7 @@ margin-bottom: 16px;
   .hero {
   display: block;
   margin: 0 auto;
-  max-width: 100%;
+  max-width: 768px;
   background-color: var(--navy-blue);
   background-image: linear-gradient(
     to bottom,
@@ -1174,6 +1177,12 @@ margin-bottom: 16px;
     max-width: 264px;
   }
 
+  .footer-tab-continer {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 72px;
+  }
+
   .footer-paragraph {
     margin-bottom: 0;
   }
@@ -1247,7 +1256,7 @@ margin-bottom: 16px;
   .hero {
     display: block;
     margin: 0 auto;
-    max-width: 100%;
+    max-width: 1158px;
     background-color: var(--navy-blue);
     background-image: linear-gradient(
       to bottom,
@@ -1336,6 +1345,9 @@ margin-bottom: 16px;
 
   .footer-paragraph {
     max-width: 264px;
+  }
+
+  .footer-social {
   }
 
   .footer-subscribe {
