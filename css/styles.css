@@ -1190,8 +1190,10 @@ margin-bottom: 16px;
     min-height: 584px;
     padding: 72px 24px 24px 24px;
   }
-
 }
+
+
+
 
 @media screen and (min-width: 1158px) {
  
@@ -1292,10 +1294,13 @@ margin-bottom: 16px;
 
 /*************************** FOOTER **********************/
   .footer-wrapper {
-    padding-left: 0;
-    padding-right: 0;
     flex-direction: row;
     align-items: baseline;
+  }
+
+  .footer-tab-continer {
+    gap: 0;
+    margin-bottom: 0;
   }
 
   .footer-head-container {
