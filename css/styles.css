@@ -84,10 +84,10 @@ img {
 /************************* HEADER***********************/
 .header {
   box-shadow: 0 1px 6px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 2px 1px 0 rgba(46, 47, 66, 0.08);
+  border-bottom: 1px solid var(--cornflower);
 }
 
 .header-wrapper {
-  border-bottom: 1px solid var(--cornflower);
   padding-top: 16px;
   padding-bottom: 16px;
 
@@ -129,7 +129,7 @@ img {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: var(--white);
+  background-color: transparent;
 }
 
 .header-button-icon {
@@ -197,6 +197,10 @@ img {
 
 }
 
+.current-mob-nav {
+  color: var(--ocean);
+}
+
 .mob-nav-link:hover,
 .mob-nav-link:focus {
   color: var(--ocean);
@@ -222,7 +226,11 @@ img {
 
 .mob-address-link:hover,
 .mob-address-link:focus {
-  color: var(--ocean);
+  color: var(--iris);
+}
+
+.current-mob-adress {
+  color: var(--iris);
 }
 
 .mob-icon-list {
@@ -535,7 +543,6 @@ img {
 }
 
 .logo-footer {
-  /* display: inline-block; */
   display: flex;
   justify-content: center;
   color: var(--cloud);
@@ -874,6 +881,7 @@ margin-bottom: 16px;
 .form-checked-icon {
   width: 16px;
   height: 16px;
+  flex-shrink: 0;
   border-radius: 2px;
   border: 1px solid var(--navy-blue-modal);
   margin-right: 8px;
@@ -955,6 +963,9 @@ margin-bottom: 16px;
   }
 
   /************************* HEADER***********************/
+  .modal-mob-menu {
+    display: none;
+  }
 
   .header-wrapper {
     padding-top: 0;
@@ -1137,6 +1148,14 @@ margin-bottom: 16px;
     margin-bottom: 72px;
   }
 
+  .logo-footer {
+    justify-content: start;
+  }
+
+  .footer-social-paragraph {
+    text-align: left;
+  }
+
   .footer-paragraph {
     margin-bottom: 0;
   }
@@ -1232,11 +1251,12 @@ margin-bottom: 16px;
     ), 
     url(../images/people-office_2x.jpg);
   }
+  }
 
   .hero-title {
   margin-bottom: 48px;
   }
-}
+
 
 /************************ Section OUR FEATURES **************/
   .wrapper-features-icon {
