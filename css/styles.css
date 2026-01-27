@@ -300,6 +300,7 @@ img {
 
 .hero-title {
   margin-top: 0;
+  max-width: 216px;
   font-weight: 700;
   font-size: 36px;
   line-height: 1.11;
@@ -1248,6 +1249,11 @@ margin-bottom: 16px;
     ), 
     url(../images/people-office_2x.jpg);
   }
+  }
+
+  .hero-wrapper{
+  padding-top: 188px;
+  padding-bottom: 188px;
   }
 
   .hero-title {
